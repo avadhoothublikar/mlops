@@ -3,5 +3,5 @@ b = "welcome to training"
 print(a)
 print(b)
 
-str1 = "Hey how are you"
-print(str1)
+str1_master = "Hey how are you? I'm fine"
+print(str1_master)
